@@ -1,0 +1,24 @@
+.elementor-18 .elementor-element.elementor-element-6a8f64c4 .ekit_navsearch-button {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .elementor-43 .elementor-element.elementor-element-79d73fa8 {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .search .page-header .entry-title {
+    overflow-wrap: anywhere;
+  }
+
+  html:has(body.single-metform-form),
+  body.single-metform-form .mf-form-wrapper {
+    overflow-x: clip;
+  }
+}
